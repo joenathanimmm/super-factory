@@ -8,13 +8,12 @@
 <meta name="apple-mobile-web-app-title" content="Super Factory">
 <link rel="apple-touch-icon" sizes="180x180" href="ikon-180.png">
 <link rel="icon" type="image/png" href="ikon-192.png">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="manifest" href="manifest.webmanifest?v=2">
 <script>
-  // Ikon di layar utama membuka start_url di manifest.webmanifest (?buka=1), yang langsung meneruskan ke aplikasi.
-  // Alamat halaman ini sendiri sengaja tidak diubah: kalau ikut berisi ?buka=1, memindahkannya dari WhatsApp
-  // ke Safari langsung membuka aplikasi, dan ikon yang dipasang dari sana hanya huruf S.
+  // Ikon di layar utama membuka start_url di manifest.webmanifest (?ikon=1), yang langsung meneruskan ke aplikasi.
+  // Alamat lain selalu menampilkan cara memasang, termasuk ?buka=1 dari versi pertama yang sudah terlanjur disalin.
   var APLIKASI = 'https://script.google.com/a/macros/vidio.com/s/AKfycbwyuPq6YwUU7sryVbw4OaFiguW4RzAI3WeC_CfztOn2oZO9DxsJqX9JhyJq-KBf2pMA0w/exec';
-  if (/[?&]buka=1/.test(location.search)) location.replace(APLIKASI);
+  if (/[?&]ikon=1/.test(location.search)) location.replace(APLIKASI);
 </script>
 <style>
   :root { color-scheme: light dark; --bg: #fafaf9; --kartu: #fff; --t1: #1f1d1a; --t2: #6b665e; --garis: #e7e5e1; }

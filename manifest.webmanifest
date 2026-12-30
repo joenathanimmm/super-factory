@@ -1,7 +1,7 @@
 {
   "name": "Super Factory",
   "short_name": "Super Factory",
-  "start_url": "./?buka=1",
+  "start_url": "./?ikon=1",
   "scope": "./",
   "display": "browser",
   "background_color": "#ffffff",

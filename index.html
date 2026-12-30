@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Super Factory</title>
+<meta name="apple-mobile-web-app-title" content="Super Factory">
+<link rel="apple-touch-icon" sizes="180x180" href="ikon-180.png">
+<link rel="icon" type="image/png" href="ikon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<script>
+  // Ikon di layar utama menyimpan alamat dengan ?buka=1, yang langsung meneruskan ke aplikasi.
+  // Alamat tanpa ?buka=1 menampilkan cara memasangnya.
+  var APLIKASI = 'https://script.google.com/a/macros/vidio.com/s/AKfycbwyuPq6YwUU7sryVbw4OaFiguW4RzAI3WeC_CfztOn2oZO9DxsJqX9JhyJq-KBf2pMA0w/exec';
+  if (/[?&]buka=1/.test(location.search)) location.replace(APLIKASI);
+  else history.replaceState(null, '', '?buka=1');
+</script>
+<style>
+  :root { color-scheme: light dark; --bg: #fafaf9; --kartu: #fff; --t1: #1f1d1a; --t2: #6b665e; --garis: #e7e5e1; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #141415; --kartu: #1c1c1e; --t1: #f2f1ef; --t2: #a3a09a; --garis: #2e2e31; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 40px 20px; background: var(--bg); color: var(--t1); font: 16px/24px system-ui, sans-serif; }
+  main { max-width: 400px; margin: 0 auto; }
+  img { display: block; width: 88px; height: 88px; border: 1px solid var(--garis); border-radius: 20px; }
+  h1 { margin: 20px 0 4px; font-size: 24px; line-height: 32px; font-weight: 600; }
+  p { margin: 0; color: var(--t2); }
+  .langkah { margin: 24px 0; padding: 16px 20px; border: 1px solid var(--garis); border-radius: 14px; background: var(--kartu); }
+  h2 { margin: 0 0 8px; font-size: 16px; font-weight: 600; }
+  ol { margin: 0; padding-left: 20px; }
+  li + li { margin-top: 8px; }
+  a { display: block; padding: 12px; border-radius: 12px; background: var(--t1); color: var(--bg); text-align: center; text-decoration: none; font-weight: 500; }
+  a:focus-visible { outline: 2px solid var(--t1); outline-offset: 3px; }
+  .ios .android, .android-hp .iphone { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <img src="ikon-192.png" alt="">
+  <h1>Super Factory</h1>
+  <p>Pasang ikonnya di layar utama HP</p>
+  <section class="langkah iphone">
+    <h2>iPhone (Safari)</h2>
+    <ol>
+      <li>Ketuk Bagikan (Share). Kalau tidak terlihat, buka dulu menu di samping alamat</li>
+      <li>Ketuk Lihat Lainnya (View More), lalu pilih Tambah ke Layar Utama (Add to Home Screen)</li>
+      <li>Kalau ada pilihan Buka sebagai App Web (Open as Web App), matikan</li>
+      <li>Ketuk Tambah (Add)</li>
+    </ol>
+  </section>
+  <section class="langkah android">
+    <h2>Android (Chrome)</h2>
+    <ol>
+      <li>Ketuk menu titik tiga di kanan atas</li>
+      <li>Pilih Tambahkan ke layar utama (Add to Home screen)</li>
+      <li>Ketuk Tambahkan (Add)</li>
+    </ol>
+  </section>
+  <a id="buka" href="#">Buka Super Factory</a>
+</main>
+<script>
+  document.getElementById('buka').href = APLIKASI;
+  var hp = navigator.userAgent;
+  document.documentElement.className = /iPhone|iPad/.test(hp) ? 'ios' : /Android/.test(hp) ? 'android-hp' : '';
+</script>
+</body>
+</html>

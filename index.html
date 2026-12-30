@@ -10,11 +10,11 @@
 <link rel="icon" type="image/png" href="ikon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <script>
-  // Ikon di layar utama menyimpan alamat dengan ?buka=1, yang langsung meneruskan ke aplikasi.
-  // Alamat tanpa ?buka=1 menampilkan cara memasangnya.
+  // Ikon di layar utama membuka start_url di manifest.webmanifest (?buka=1), yang langsung meneruskan ke aplikasi.
+  // Alamat halaman ini sendiri sengaja tidak diubah: kalau ikut berisi ?buka=1, memindahkannya dari WhatsApp
+  // ke Safari langsung membuka aplikasi, dan ikon yang dipasang dari sana hanya huruf S.
   var APLIKASI = 'https://script.google.com/a/macros/vidio.com/s/AKfycbwyuPq6YwUU7sryVbw4OaFiguW4RzAI3WeC_CfztOn2oZO9DxsJqX9JhyJq-KBf2pMA0w/exec';
   if (/[?&]buka=1/.test(location.search)) location.replace(APLIKASI);
-  else history.replaceState(null, '', '?buka=1');
 </script>
 <style>
   :root { color-scheme: light dark; --bg: #fafaf9; --kartu: #fff; --t1: #1f1d1a; --t2: #6b665e; --garis: #e7e5e1; }
@@ -45,7 +45,7 @@
       <li>Ketuk Bagikan (Share). Kalau tidak terlihat, buka dulu menu di samping alamat</li>
       <li>Ketuk Lihat Lainnya (View More), lalu pilih Tambah ke Layar Utama (Add to Home Screen)</li>
       <li>Kalau ada pilihan Buka sebagai App Web (Open as Web App), matikan</li>
-      <li>Ketuk Tambah (Add)</li>
+      <li>Pastikan gambar pabrik terlihat, lalu ketuk Tambah (Add)</li>
     </ol>
   </section>
   <section class="langkah android">
@@ -53,7 +53,7 @@
     <ol>
       <li>Ketuk menu titik tiga di kanan atas</li>
       <li>Pilih Tambahkan ke layar utama (Add to Home screen)</li>
-      <li>Ketuk Tambahkan (Add)</li>
+      <li>Pastikan gambar pabrik terlihat, lalu ketuk Tambahkan (Add)</li>
     </ol>
   </section>
   <a id="buka" href="#">Buka Super Factory</a>
